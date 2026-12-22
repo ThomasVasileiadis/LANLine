@@ -1,0 +1,6 @@
+{
+  "name": "LANline",
+  "description": "A modern, fluid local-network group chat application that works without an internet connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
